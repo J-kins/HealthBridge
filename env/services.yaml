@@ -1,0 +1,12 @@
+services:
+  queue:
+    endpoint: nats://localhost:4222
+    health_url: http://localhost:8222/healthz
+  state_store:
+    endpoint: redis://localhost:6379
+    health_url: http://localhost:6379
+  orchestrator:
+    endpoint: http://localhost:9090
+    health_url: http://localhost:9090/health
+load_balancing:
+  strategy: round_robin

@@ -1,0 +1,7 @@
+environment: development
+log_level: info
+worker_pool_size: 4
+default_timeout: 60s
+queue_url: nats://localhost:4222
+state_store_url: redis://localhost:6379
+docker_socket_path: ./docker/docker.sock

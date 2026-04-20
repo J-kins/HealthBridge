@@ -1,0 +1,23 @@
+{
+  "name": "healthbridge-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HealthBridge frontend and local tooling scripts",
+  "scripts": {
+    "start": "npm run serve:php",
+    "serve:php": "php -S localhost:8000 -t backend/",
+    "serve:static": "python3 -m http.server 3000 --directory frontend",
+    "orch:run": "cd orchestration && go run ./cmd/orchestrator --env-dir=../env --docker-dir=../docker --listen=:9090",
+    "orch:start": "cd orchestration && go run ./cmd/orchestrator start",
+    "orch:bootstrap": "cd orchestration && go run ./cmd/orchestrator start",
+    "orch:worker": "cd orchestration && go run ./cmd/worker --orchestrator=http://localhost:9090 --id=worker-local-1",
+    "orch:build": "cd orchestration && go build ./...",
+    "orch:stage:up": "cd docker && docker compose up --build -d orchestrator worker redis nats",
+    "orch:stage:down": "cd docker && docker compose down",
+    "dev": "echo \"Run two terminals: npm run serve:php and npm run serve:static\"",
+    "test": "echo \"No JS tests configured yet\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

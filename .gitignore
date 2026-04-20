@@ -1,0 +1,14 @@
+.env
+/vendor
+/backend/vendor
+/node_modules
+/logs/*.log
+/cache/redis/*
+.env.local
+.env.docker
+docker/.env
+docker/mysql-data/
+docker/redis-data/
+.idea/
+.vscode/
+.DS_Store

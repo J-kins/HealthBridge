@@ -1,0 +1,15 @@
+FROM golang:1.22-alpine AS builder
+WORKDIR /src
+COPY orchestration/go.mod orchestration/go.sum* ./
+RUN go mod download || true
+COPY orchestration/ .
+RUN go build -o /out/orchestrator ./cmd/orchestrator
+RUN go build -o /out/worker ./cmd/worker
+
+FROM alpine:3.20
+WORKDIR /app
+RUN adduser -D -u 10001 orch
+COPY --from=builder /out/orchestrator /usr/local/bin/orchestrator
+COPY --from=builder /out/worker /usr/local/bin/worker
+USER orch
+CMD ["orchestrator", "--env-dir=/app/env", "--docker-dir=/app/docker", "--listen=:9090"]

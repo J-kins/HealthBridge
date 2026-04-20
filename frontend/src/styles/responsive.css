@@ -1,0 +1,58 @@
+@media (max-width: 768px) {
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .clinic-setup-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-form-panel {
+    padding: 32px 20px;
+  }
+
+  .auth-visual-panel {
+    padding: 24px 20px 34px;
+  }
+
+  .auth-visual-panel img {
+    width: 100%;
+    max-height: 340px;
+  }
+
+  .dashboard-shell {
+    padding: 12px;
+  }
+
+  .dash-header {
+    grid-template-columns: 1fr;
+  }
+
+  .dash-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .dash-welcome {
+    display: block;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .list-item {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-dropdown {
+    right: 12px;
+    left: 12px;
+    width: auto;
+  }
+}

@@ -1,0 +1,40 @@
+openapi: 3.0.3
+info:
+  title: HealthBridge Orchestrator API
+  version: 1.0.0
+paths:
+  /api/v1/workflows: 
+    post:
+      summary: Submit workflow
+      responses:
+        '202':
+          description: Accepted
+  /api/v1/workflows/{id}:
+    get:
+      summary: Get workflow status
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: Workflow status
+  /api/v1/tasks:
+    get:
+      summary: List tasks
+      responses:
+        '200':
+          description: Task list
+  /api/v1/workflows/{id}/cancel:
+    post:
+      summary: Cancel workflow
+      responses:
+        '200':
+          description: Cancel result
+  /api/v1/workers/scale:
+    post:
+      summary: Scale workers
+      responses:
+        '200':
+          description: Worker scale result

@@ -1,0 +1,36 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    ['method' => 'POST', 'path' => '/api/auth/login'],
+    ['method' => 'POST', 'path' => '/api/auth/register'],
+    ['method' => 'POST', 'path' => '/api/auth/logout'],
+    ['method' => 'GET', 'path' => '/api/auth/me'],
+    ['method' => 'GET', 'path' => '/api/clinics'],
+    ['method' => 'GET', 'path' => '/api/clinics/{id}'],
+    ['method' => 'POST', 'path' => '/api/clinics'],
+    ['method' => 'PUT', 'path' => '/api/clinics/{id}'],
+    ['method' => 'DELETE', 'path' => '/api/clinics/{id}'],
+    ['method' => 'GET', 'path' => '/api/search'],
+    ['method' => 'GET', 'path' => '/api/search/nearby'],
+    ['method' => 'GET', 'path' => '/api/search/clinics'],
+    ['method' => 'GET', 'path' => '/api/medicines'],
+    ['method' => 'GET', 'path' => '/api/clinics/medicines'],
+    ['method' => 'POST', 'path' => '/api/clinics/medicines'],
+    ['method' => 'PUT', 'path' => '/api/clinics/medicines/bulk'],
+    ['method' => 'PUT', 'path' => '/api/clinics/medicines/{inventoryId}'],
+    ['method' => 'GET', 'path' => '/api/medicines/search'],
+    ['method' => 'POST', 'path' => '/api/clinics/staff/invite'],
+    ['method' => 'POST', 'path' => '/api/clinics/staff/invite/resend'],
+    ['method' => 'GET', 'path' => '/api/clinics/staff'],
+    ['method' => 'DELETE', 'path' => '/api/clinics/staff/{userId}'],
+    ['method' => 'GET', 'path' => '/api/staff/invitation'],
+    ['method' => 'POST', 'path' => '/api/staff/accept-invitation'],
+    ['method' => 'GET', 'path' => '/api/reviews/clinic/{id}'],
+    ['method' => 'POST', 'path' => '/api/reviews'],
+    ['method' => 'POST', 'path' => '/api/appointments'],
+    ['method' => 'GET', 'path' => '/api/clinic/appointments'],
+    ['method' => 'GET', 'path' => '/api/appointments/user'],
+    ['method' => 'POST', 'path' => '/api/notifications/sms'],
+];
